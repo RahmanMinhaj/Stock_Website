@@ -1,0 +1,2242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buriganga Equity Management Ltd. | BEML - Stock Broker & Investment</title>
+
+<!-- ===== SEO META TAGS ===== -->
+<meta name="description" content="Buriganga Equity Management Ltd. (BEML) is a leading stock broker and investment firm in Bangladesh. Open BO account, trade DSE & CSE shares, IPO applications, and portfolio management services.">
+<meta name="keywords" content="Buriganga Equity Management, BEML, stock broker Bangladesh, DSE, CSE, share trading, BO account, IPO, investment, Dhaka Stock Exchange, bemlbd.com">
+<meta name="author" content="Buriganga Equity Management Ltd.">
+<meta name="robots" content="index, follow">
+<meta name="googlebot" content="index, follow">
+<link rel="canonical" href="https://bemlbd.com/">
+
+<!-- ===== OPEN GRAPH (Facebook / LinkedIn) ===== -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bemlbd.com/">
+<meta property="og:title" content="Buriganga Equity Management Ltd. | BEML">
+<meta property="og:description" content="Bangladesh-এর অন্যতম বিশ্বস্ত স্টক ব্রোকার। DSE ও CSE-তে শেয়ার ট্রেড করুন, BO অ্যাকাউন্ট খুলুন, IPO আবেদন করুন।">
+<meta property="og:image" content="https://bemlbd.com/image/beml-og-image.jpg">
+<meta property="og:site_name" content="BEML Bangladesh">
+<meta property="og:locale" content="bn_BD">
+
+<!-- ===== TWITTER CARD ===== -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Buriganga Equity Management Ltd. | BEML">
+<meta name="twitter:description" content="Bangladesh-এর বিশ্বস্ত স্টক ব্রোকার — BEML। BO অ্যাকাউন্ট, শেয়ার ট্রেড, IPO সেবা।">
+<meta name="twitter:image" content="https://bemlbd.com/image/beml-og-image.jpg">
+
+<!-- ===== STRUCTURED DATA (JSON-LD) ===== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FinancialService",
+  "name": "Buriganga Equity Management Ltd.",
+  "alternateName": "BEML",
+  "url": "https://bemlbd.com",
+  "logo": "https://bemlbd.com/image/beml-logo.png",
+  "description": "Leading stock broker and investment firm in Bangladesh providing DSE/CSE trading, BO account opening, IPO application, and portfolio management services.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "BD",
+    "addressLocality": "Dhaka",
+    "addressRegion": "Dhaka Division"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "info@bemlbd.com",
+    "contactType": "customer service"
+  },
+  "sameAs": [
+    "https://bemlbd.com"
+  ]
+}
+</script>
+
+<!-- ===== SERVICE WORKER REGISTRATION (Fast Reload / Caching) ===== -->
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function() {
+    navigator.serviceWorker.register('/sw.js').then(function(reg) {
+      console.log('BEML SW registered:', reg.scope);
+    }).catch(function(err) {
+      console.log('SW registration failed:', err);
+    });
+  });
+}
+</script>
+
+<link rel="icon" type="image/x-icon" href="https://bemlbd.com/image/x-icon/BEM_favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #0d1b5e;
+  --blue: #1a237e;
+  --blue-mid: #1565C0;
+  --blue-light: #e8eaf6;
+  --accent: #2979FF;
+  --gold: #F9A825;
+  --text: #1a1a2e;
+  --text-muted: #5a5a7a;
+  --bg: #fff;
+  --bg-soft: #f7f8fc;
+  --border: #e4e6f0;
+  --radius: 10px;
+  --radius-lg: 16px;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'DM Sans', sans-serif; color: var(--text); background: var(--bg); line-height: 1.6; }
+h1,h2,h3,h4,h5,h6 { font-family: 'Plus Jakarta Sans', sans-serif; }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; }
+
+/* ===== PAGE SYSTEM ===== */
+.page { display: none; }
+.page.active { display: block; }
+
+/* ===== NAVBAR ===== */
+nav {
+  background: #fafafa;
+  border-bottom: 1px solid var(--border);
+  padding: 0 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  height: 68px;
+  box-shadow: 0 2px 16px rgba(241, 70, 22, 0.07);
+}
+.nav-logo { display: flex; align-items: center; gap: 12px; cursor: pointer; }
+.nav-logo-mark {
+  width: 42px; height: 42px;
+  background: linear-gradient(135deg, var(--navy), var(--blue-mid));
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  color: #ffffff; font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 800; font-size: 13px; letter-spacing: 0.5px;
+}
+.nav-logo-text .n1 { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 14px; color: var(--navy); }
+.nav-logo-text .n2 { font-size: 10px; color: #888; }
+.nav-links { display: flex; align-items: center; gap: 6px; font-size: 13.5px; font-weight: 500; }
+.nav-links a, .nav-links .nav-item {
+  color: #000000;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.18s;
+  position: relative;
+}
+.nav-links a:hover, .nav-links .nav-item:hover { color: var(--navy); background: var(--blue-light); }
+.nav-links .nav-item.has-dropdown { display: flex; align-items: center; gap: 4px; }
+.nav-links .nav-item.has-dropdown::after { content: '▾'; font-size: 10px; }
+.dropdown-wrap { position: relative; }
+.dropdown {
+  display: none;
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  min-width: 210px;
+  box-shadow: 0 8px 32px rgba(13,27,94,0.13);
+  overflow: hidden;
+  z-index: 300;
+}
+.dropdown-wrap:hover .dropdown { display: block; }
+.dropdown a {
+  display: block;
+  padding: 10px 18px;
+  font-size: 13px;
+  color: #000000;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.dropdown a:hover { background: var(--blue-light); color: var(--navy); }
+.nav-login {
+  background: var(--navy);
+  color: #fff !important;
+  padding: 8px 18px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+.nav-login:hover { background: var(--blue-mid) !important; }
+
+/* ===== FOOTER ===== */
+footer {
+  background: var(--navy);
+  color: rgba(255,255,255,0.75);
+  padding: 60px 48px 24px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr 1fr 1.6fr;
+  gap: 48px;
+  margin-bottom: 48px;
+}
+.footer-brand .fb-name { font-family: 'Plus Jakarta Sans',sans-serif; font-weight: 700; font-size: 15px; color: #ffffff; margin-bottom: 2px; }
+.footer-brand .fb-sub { font-size: 11px; color: rgb(255, 255, 255); margin-bottom: 14px; }
+.footer-brand p { font-size: 13px; line-height: 1.75; color: rgb(255, 255, 255); }
+.footer-col h4 { font-family: 'Plus Jakarta Sans',sans-serif; font-size: 11px; font-weight: 700; color: rgb(255, 255, 255); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 16px; }
+.footer-col a { display: block; font-size: 13px; color: rgb(255, 255, 255); margin-bottom: 9px; cursor: pointer; transition: color 0.2s; }
+.footer-col a:hover { color: #000000; }
+.footer-contact p { font-size: 13px; color: rgb(255, 255, 255); margin-bottom: 7px; }
+
+.app-btn {
+  display: flex; align-items: center; gap: 10px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 9px;
+  padding: 9px 14px;
+  color: #fff;
+  font-size: 12px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.app-btn:hover { background: rgba(255,255,255,0.30); }
+.app-btn .ab-small { display: block; font-size: 10px; color: rgba(255,255,255,0.5); }
+.app-btn strong { display: block; font-family: 'Plus Jakarta Sans',sans-serif; font-size: 13px; }
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.30);
+  padding-top: 20px;
+  text-align: center;
+  font-size: 12px;
+  color: rgb(255, 255, 255);
+}
+.social-links {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+.social-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.10);
+  border: 1px solid rgba(255,255,255,0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.2s;
+  cursor: pointer;
+}
+.social-btn:hover {
+  background: rgba(255,255,255,0.25);
+  transform: translateY(-2px);
+}
+.social-btn svg {
+  width: 18px;
+  height: 18px;
+  fill: #fff;
+}
+/* ===== JOB POPUP ===== */
+#jobPopupOverlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+#jobPopup {
+  background: #fff;
+  border-radius: 18px;
+  width: 90%;
+  max-width: 480px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+  transform: scale(0.9);
+  transition: transform 0.3s;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+.popup-header {
+  background: linear-gradient(135deg, #1565C0, #0d1b5e);
+  padding: 28px 24px 22px;
+  text-align: center;
+  position: relative;
+}
+.popup-header h2 {
+  color: #fff;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+.popup-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.2);
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+  line-height: 1;
+}
+.popup-close:hover { background: rgba(255,255,255,0.35); }
+.popup-body {
+  padding: 24px 28px 30px;
+  text-align: center;
+}
+.popup-position {
+  color: #ff0202;
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+.popup-desc {
+  color: #333;
+  font-size: 14px;
+  line-height: 1.85;
+  margin-bottom: 22px;
+  font-family: 'DM Sans', sans-serif;
+}
+.popup-email-label {
+  font-size: 15px;
+  font-weight: 700;
+  color: #222;
+  text-decoration: underline;
+  margin-bottom: 6px;
+}
+.popup-email-addr {
+  font-size: 14px;
+  color: #555;
+  font-family: 'DM Sans', sans-serif;
+}
+/* ===== SCROLL TO TOP ===== */
+#scrollTopBtn {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #0d68b8, #0d68b8);
+  box-shadow: 0 4px 18px rgba(30,136,229,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: none;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.3s, transform 0.3s, box-shadow 0.2s;
+  z-index: 999;
+}
+#scrollTopBtn.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+#scrollTopBtn:hover {
+  box-shadow: 0 6px 24px rgba(30,136,229,0.6);
+  transform: translateY(-3px);
+}
+#scrollTopBtn svg {
+  width: 22px;
+  height: 22px;
+  fill: #fff;
+}
+
+/* ===== SHARED COMPONENTS ===== */
+.page-hero {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 60%, var(--blue-mid) 100%);
+  color: #fff;
+  padding: 64px 48px;
+  text-align: center;
+}
+.page-hero h1 { font-size: 38px; font-weight: 800; margin-bottom: 10px; }
+.page-hero p { font-size: 16px; color: rgba(255,255,255,0.75); max-width: 520px; margin: 0 auto; }
+.breadcrumb { display: flex; align-items: center; gap: 8px; font-size: 13px; color: rgba(255,255,255,0.55); justify-content: center; margin-bottom: 16px; }
+.breadcrumb a { color: rgba(255,255,255,0.7); cursor: pointer; }
+.breadcrumb a:hover { color: #fff; }
+.breadcrumb span { color: rgba(255,255,255,0.35); }
+.section-tag {
+  display: inline-block;
+  background: var(--blue-light);
+  color: var(--blue);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 5px 14px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin-bottom: 12px;
+}
+.section { padding: 72px 48px; }
+.section-center { text-align: center; }
+.section-center h2 { font-size: 32px; font-weight: 800; margin-bottom: 10px; }
+.section-center .lead { color: var(--text-muted); font-size: 15px; max-width: 540px; margin: 0 auto 48px; }
+.btn-primary {
+  display: inline-block;
+  background: var(--navy);
+  color: #fff;
+  padding: 12px 26px;
+  border-radius: 8px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn-primary:hover { background: var(--blue-mid); }
+.btn-outline {
+  display: inline-block;
+  border: 2px solid var(--navy);
+  color: var(--navy);
+  padding: 11px 24px;
+  border-radius: 8px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.btn-outline:hover { background: var(--navy); color: #fff; }
+
+/* ===== HOME PAGE ===== */
+.hero {
+  background: linear-gradient(140deg, #06103d 0%, var(--navy) 40%, var(--blue) 70%, var(--blue-mid) 100%);
+  color: #fff;
+  padding: 96px 48px 80px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero-bg-circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.035);
+}
+.hero-bg-circle.c1 { width: 400px; height: 400px; top: -120px; left: -100px; }
+.hero-bg-circle.c2 { width: 600px; height: 600px; bottom: -200px; right: -150px; }
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 24px;
+  padding: 7px 18px;
+  font-size: 13px;
+  margin-bottom: 24px;
+  position: relative;
+}
+.hero-badge::before {
+  content: '';
+  width: 7px; height: 7px;
+  background: #4CAF50;
+  border-radius: 50%;
+}
+.hero h1 {
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 20px;
+  position: relative;
+}
+.hero h1 span { color: #64B5F6; }
+.hero p {
+  font-size: 17px;
+  color: rgba(255,255,255,0.75);
+  max-width: 560px;
+  margin: 0 auto 36px;
+  line-height: 1.75;
+  position: relative;
+}
+.hero-btns { display: flex; gap: 14px; justify-content: center; margin-bottom: 64px; position: relative; }
+.hero-btn-primary {
+  background: #fff; color: var(--navy);
+  padding: 14px 30px; border-radius: 9px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700; font-size: 14px; cursor: pointer;
+  transition: all 0.2s;
+}
+.hero-btn-primary:hover { background: #e8f0ff; transform: translateY(-1px); }
+.hero-btn-outline {
+  border: 2px solid rgba(255,255,255,0.5); color: #fff;
+  padding: 14px 30px; border-radius: 9px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600; font-size: 14px; cursor: pointer;
+  transition: all 0.2s;
+}
+.hero-btn-outline:hover { background: rgba(255,255,255,0.1); }
+.stats-row { display: flex; justify-content: center; gap: 64px; flex-wrap: wrap; position: relative; }
+.stat-item { text-align: center; }
+.stat-item .snum {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 34px; font-weight: 800; color: #fff;
+}
+.stat-item .slbl { font-size: 12px; color: rgba(255,255,255,0.55); margin-top: 2px; }
+
+/* Services Section */
+.services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.service-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px 24px;
+  transition: all 0.22s;
+  cursor: pointer;
+}
+.service-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 8px 28px rgba(41,121,255,0.1);
+  transform: translateY(-3px);
+}
+.svc-icon {
+  width: 50px; height: 50px;
+  background: var(--blue-light);
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 18px;
+  color: var(--blue);
+}
+.service-card h5 { font-size: 15px; font-weight: 700; margin-bottom: 9px; color: var(--text); }
+.service-card p { font-size: 13px; color: var(--text-muted); line-height: 1.65; margin-bottom: 14px; }
+.service-card .learn-link { color: var(--accent); font-size: 13px; font-weight: 600; }
+
+/* Corporate Profile */
+.profile-section { background: var(--bg-soft); }
+.profile-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.profile-text .section-tag { margin-bottom: 14px; }
+.profile-text h2 { font-size: 32px; font-weight: 800; margin-bottom: 18px; }
+.profile-text p { font-size: 14.5px; color: var(--text-muted); line-height: 1.8; margin-bottom: 14px; }
+.profile-btns { display: flex; gap: 12px; margin-top: 24px; flex-wrap: wrap; }
+.vision-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+}
+.vision-card h4 { font-size: 17px; font-weight: 700; color: var(--navy); margin-bottom: 20px; }
+.vm-block { margin-bottom: 20px; }
+.vm-block h5 { font-size: 14px; font-weight: 700; color: var(--text); margin-bottom: 8px; }
+.vm-block p, .vm-block li { font-size: 13px; color: var(--text-muted); line-height: 1.7; }
+.vm-block ul { padding-left: 18px; }
+.vm-block ul li { margin-bottom: 5px; }
+
+/* Platforms */
+.platforms-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.platform-card { border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; transition: all 0.22s; }
+.platform-card:hover { box-shadow: 0 8px 28px rgba(13,27,94,0.1); transform: translateY(-2px); }
+.platform-img {
+  height: 190px;
+  display: flex; align-items: center; justify-content: center;
+}
+.platform-img svg { width: 52px; height: 52px; color: rgba(255,255,255,0.4); }
+.platform-body { padding: 22px; }
+.platform-body h5 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+.platform-body p { font-size: 13px; color: var(--text-muted); line-height: 1.65; margin-bottom: 14px; }
+.pf-features { list-style: none; margin-bottom: 18px; }
+.pf-features li {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  padding: 3px 0;
+  display: flex; align-items: center; gap: 7px;
+}
+.pf-features li::before { content: '✓'; color: var(--accent); font-weight: 700; font-size: 13px; }
+.platform-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.pf-btn {
+  background: var(--navy); color: #fff;
+  padding: 8px 16px; border-radius: 7px;
+  font-size: 12px; font-weight: 600; cursor: pointer;
+  transition: background 0.2s;
+}
+.pf-btn:hover { background: var(--blue-mid); }
+.pf-btn-sm {
+  border: 1.5px solid var(--navy); color: var(--navy);
+  padding: 7px 14px; border-radius: 7px;
+  font-size: 12px; font-weight: 600; cursor: pointer;
+  transition: all 0.2s;
+}
+.pf-btn-sm:hover { background: var(--navy); color: #fff; }
+
+/* Newsletter */
+.newsletter-strip {
+  background: linear-gradient(135deg, var(--navy), var(--blue-mid));
+  color: #fff;
+  padding: 64px 48px;
+  text-align: center;
+}
+.newsletter-strip h3 { font-size: 28px; font-weight: 800; margin-bottom: 10px; }
+.newsletter-strip p { color: rgba(255,255,255,0.7); font-size: 15px; margin-bottom: 30px; }
+.nl-form { display: flex; gap: 10px; justify-content: center; max-width: 440px; margin: 0 auto; }
+.nl-form input {
+  flex: 1; padding: 13px 16px;
+  border-radius: 8px; border: none;
+  font-size: 14px; outline: none;
+  font-family: 'DM Sans', sans-serif;
+}
+.nl-form button {
+  background: #fff; color: var(--navy);
+  padding: 13px 24px; border-radius: 8px;
+  border: none; font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700; font-size: 14px; cursor: pointer;
+  transition: all 0.2s;
+}
+.nl-form button:hover { background: #e8f0ff; }
+
+/* ===== SERVICES PAGE ===== */
+.services-section { padding: 64px 48px; }
+.services-section h2 { font-size: 26px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+.services-section .sub { color: var(--text-muted); font-size: 14px; margin-bottom: 36px; }
+.svc-group { margin-bottom: 56px; }
+.svc-group-title {
+  font-size: 20px; font-weight: 800;
+  color: var(--navy);
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--blue-light);
+}
+.svc-cards-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.svc-detail-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+  transition: all 0.2s;
+}
+.svc-detail-card:hover { border-color: var(--accent); box-shadow: 0 4px 20px rgba(41,121,255,0.08); }
+.svc-detail-card h5 { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 10px; }
+.svc-detail-card p { font-size: 13px; color: var(--text-muted); line-height: 1.7; margin-bottom: 14px; }
+.doc-list-title { font-size: 12px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; }
+.doc-list { list-style: none; }
+.doc-list li {
+  font-size: 12.5px; color: var(--text-muted);
+  padding: 4px 0; display: flex; align-items: flex-start; gap: 7px;
+}
+.doc-list li::before { content: '·'; color: var(--accent); font-size: 18px; line-height: 1; flex-shrink: 0; }
+.dl-btns { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
+.dl-btn {
+  background: var(--navy); color: #fff;
+  padding: 7px 16px; border-radius: 7px;
+  font-size: 12px; font-weight: 600;
+  cursor: pointer; transition: background 0.2s;
+}
+.dl-btn:hover { background: var(--blue-mid); }
+.svc-wide-card {
+  background: #fff; border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 28px;
+  margin-bottom: 20px;
+}
+.svc-wide-card h5 { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 10px; }
+.svc-wide-card p { font-size: 13px; color: var(--text-muted); line-height: 1.7; margin-bottom: 12px; }
+.platform-opts { list-style: none; display: grid; grid-template-columns: repeat(2,1fr); gap: 8px; margin-bottom: 14px; }
+.platform-opts li {
+  font-size: 12.5px; color: var(--text-muted);
+  padding: 7px 12px; background: var(--bg-soft);
+  border-radius: 7px; display: flex; align-items: center; gap: 7px;
+}
+.platform-opts li::before { content: '▸'; color: var(--accent); }
+.addl-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 20px; }
+
+/* ===== BRANCHES PAGE ===== */
+.branches-intro { padding: 56px 48px 0; text-align: center; }
+.branches-intro h2 { font-size: 28px; font-weight: 800; margin-bottom: 10px; }
+.branches-intro p { color: var(--text-muted); font-size: 15px; }
+.branches-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; padding: 40px 48px 64px; }
+.branch-card {
+  background: #fff; border: 1px solid var(--border);
+  border-radius: var(--radius-lg); overflow: hidden;
+  transition: all 0.22s;
+}
+.branch-card:hover { box-shadow: 0 6px 24px rgba(13,27,94,0.1); transform: translateY(-2px); }
+.branch-img {
+  height: 180px;
+  background: linear-gradient(135deg, var(--navy), var(--blue-mid));
+  display: flex; align-items: center; justify-content: center;
+  position: relative; overflow: hidden;
+}
+.branch-img img { width: 100%; height: 100%; object-fit: cover; }
+.branch-img-fallback {
+  width: 56px; height: 56px;
+  background: rgba(255,255,255,0.15); border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+}
+.branch-img-fallback svg { width: 28px; height: 28px; color: rgba(255,255,255,0.6); }
+.branch-body { padding: 22px; }
+.branch-tag {
+  display: inline-block;
+  background: var(--blue-light); color: var(--blue);
+  font-size: 10px; font-weight: 700;
+  padding: 3px 10px; border-radius: 20px;
+  text-transform: uppercase; letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+.branch-body h3 { font-size: 17px; font-weight: 700; margin-bottom: 10px; color: var(--navy); }
+.branch-info { list-style: none; }
+.branch-info li {
+  display: flex; gap: 10px;
+  font-size: 13px; color: var(--text-muted);
+  margin-bottom: 7px; align-items: flex-start;
+}
+.branch-info li .bi-icon { color: var(--accent); flex-shrink: 0; margin-top: 1px; }
+.branch-dir-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--navy); color: #fff;
+  padding: 8px 16px; border-radius: 7px;
+  font-size: 12px; font-weight: 600;
+  margin-top: 14px; cursor: pointer;
+  transition: background 0.2s; text-decoration: none;
+}
+.branch-dir-btn:hover { background: var(--blue-mid); }
+
+/* ===== DOWNLOAD PAGE ===== */
+.download-section { padding: 56px 48px; }
+.download-section h2 { font-size: 26px; font-weight: 800; margin-bottom: 6px; }
+.download-section .dsub { color: var(--text-muted); font-size: 14px; margin-bottom: 32px; }
+.download-table-wrap {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.download-table { width: 100%; border-collapse: collapse; }
+.download-table thead tr { background: var(--navy); }
+.download-table thead th {
+  padding: 14px 18px;
+  text-align: left;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px; font-weight: 600;
+  color: rgba(255,255,255,0.8);
+  text-transform: uppercase; letter-spacing: 0.5px;
+}
+.download-table tbody tr { border-bottom: 1px solid var(--border); transition: background 0.15s; }
+.download-table tbody tr:last-child { border-bottom: none; }
+.download-table tbody tr:hover { background: var(--bg-soft); }
+.download-table tbody td { padding: 14px 18px; font-size: 13.5px; color: var(--text); }
+.download-table .sl { color: var(--text-muted); font-size: 13px; }
+.dl-action-btn {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 6px 14px; border-radius: 6px;
+  font-size: 12px; font-weight: 600; cursor: pointer;
+  transition: all 0.2s; text-decoration: none;
+  margin-right: 6px;
+}
+.dl-action-btn.preview { background: var(--blue-light); color: var(--blue); }
+.dl-action-btn.preview:hover { background: #c5cae9; }
+.dl-action-btn.download { background: var(--navy); color: #fff; }
+.dl-action-btn.download:hover { background: var(--blue-mid); }
+
+/* ===== OUR STORY PAGE ===== */
+.story-section { padding: 64px 48px; max-width: 1000px; margin: 0 auto; }
+.story-who { margin-bottom: 56px; }
+.story-who h2 { font-size: 26px; font-weight: 800; margin-bottom: 18px; color: var(--navy); }
+.story-who p { font-size: 15px; color: var(--text-muted); line-height: 1.85; margin-bottom: 14px; }
+.timeline-section h2 { font-size: 26px; font-weight: 800; color: var(--navy); margin-bottom: 36px; }
+.timeline { position: relative; padding-left: 32px; }
+.timeline::before { content: ''; position: absolute; left: 12px; top: 0; bottom: 0; width: 2px; background: var(--blue-light); }
+.tl-item { position: relative; margin-bottom: 36px; }
+.tl-dot {
+  position: absolute; left: -26px; top: 4px;
+  width: 12px; height: 12px;
+  background: var(--accent); border-radius: 50%;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 3px rgba(41,121,255,0.2);
+}
+.tl-year { font-size: 12px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+.tl-title { font-size: 16px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+.tl-desc { font-size: 13.5px; color: var(--text-muted); line-height: 1.7; }
+.vm-section { padding: 56px 48px; background: var(--bg-soft); }
+.vm-section h2 { font-size: 26px; font-weight: 800; color: var(--navy); text-align: center; margin-bottom: 36px; }
+.vm-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 900px; margin: 0 auto; }
+.vm-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px; }
+.vm-card h3 { font-size: 18px; font-weight: 700; color: var(--navy); margin-bottom: 14px; }
+.vm-card p { font-size: 13.5px; color: var(--text-muted); line-height: 1.8; margin-bottom: 12px; }
+.vm-card ul { padding-left: 18px; }
+.vm-card ul li { font-size: 13px; color: var(--text-muted); margin-bottom: 6px; }
+.values-section { padding: 56px 48px; }
+.values-section h2 { font-size: 26px; font-weight: 800; color: var(--navy); text-align: center; margin-bottom: 36px; }
+.values-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; max-width: 960px; margin: 0 auto; }
+.value-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 24px; text-align: center; }
+.value-icon { width: 48px; height: 48px; background: var(--blue-light); border-radius: 12px; margin: 0 auto 14px; display: flex; align-items: center; justify-content: center; color: var(--blue); }
+.value-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
+.value-card p { font-size: 12.5px; color: var(--text-muted); line-height: 1.65; }
+
+/* ===== BOARD PAGE ===== */
+.board-section { padding: 56px 48px; }
+.board-section h2 { font-size: 22px; font-weight: 800; color: var(--navy); text-align: center; margin-bottom: 8px; }
+.board-section .bsub { color: var(--text-muted); font-size: 14px; text-align: center; margin-bottom: 40px; }
+.board-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 22px; }
+.director-card {
+  background: #fff; border: 1px solid var(--border);
+  border-radius: var(--radius-lg); overflow: hidden;
+  text-align: center; transition: all 0.22s;
+}
+.director-card:hover { box-shadow: 0 6px 24px rgba(13,27,94,0.1); transform: translateY(-2px); }
+.dir-img {
+  width: 100%; height: 180px;
+  background: linear-gradient(135deg, var(--bg-soft), #e8eaf6);
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+.dir-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.dir-initials {
+  width: 72px; height: 72px; border-radius: 50%;
+  background: var(--blue); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 22px; font-weight: 700;
+}
+.dir-body { padding: 16px; }
+.dir-body h4 { font-size: 13.5px; font-weight: 700; margin-bottom: 4px; color: var(--text); }
+.dir-body .dir-role {
+  font-size: 11.5px; color: #fff;
+  background: var(--accent); padding: 3px 10px;
+  border-radius: 20px; display: inline-block; margin-bottom: 8px;
+}
+.dir-body p { font-size: 12px; color: var(--text-muted); line-height: 1.5; }
+
+/* ===== DEPARTMENTS PAGE ===== */
+.dept-section { padding: 56px 48px; }
+.dept-section h2 { font-size: 22px; font-weight: 800; color: var(--navy); text-align: center; margin-bottom: 8px; }
+.dept-section .dsub { color: var(--text-muted); font-size: 14px; text-align: center; margin-bottom: 40px; }
+.dept-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; }
+.dept-card {
+  background: #fff; border: 1px solid var(--border);
+  border-radius: var(--radius-lg); text-align: center;
+  overflow: hidden; transition: all 0.2s;
+}
+.dept-card:hover { box-shadow: 0 4px 16px rgba(13,27,94,0.09); transform: translateY(-2px); }
+.dept-img {
+  width: 100%; height: 160px;
+  background: var(--bg-soft);
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+.dept-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.dept-body { padding: 14px; }
+.dept-body h5 { font-size: 13px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+.dept-body .dept-title { font-size: 11.5px; color: var(--accent); font-weight: 600; margin-bottom: 3px; }
+.dept-body .dept-dept { font-size: 11px; color: var(--text-muted); }
+
+/* ===== OPEN ACCOUNT PAGE ===== */
+.open-account-section { padding: 64px 48px; max-width: 800px; margin: 0 auto; }
+.open-account-section h2 { font-size: 26px; font-weight: 800; color: var(--navy); margin-bottom: 8px; }
+.open-account-section p.lead { color: var(--text-muted); font-size: 14px; margin-bottom: 36px; }
+.account-form { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 36px; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.form-group { display: flex; flex-direction: column; gap: 6px; }
+.form-group.full { grid-column: 1/-1; }
+.form-group label { font-size: 12.5px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.4px; }
+.form-group input, .form-group select, .form-group textarea {
+  padding: 11px 14px; border: 1.5px solid var(--border);
+  border-radius: 8px; font-size: 14px;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text); outline: none;
+  transition: border-color 0.18s;
+  background: #fff;
+}
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--accent); }
+.form-group textarea { resize: vertical; min-height: 90px; }
+.form-submit { margin-top: 24px; }
+
+/* ===== CONTACT PAGE ===== */
+.contact-section { padding: 64px 48px; }
+.contact-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 48px; max-width: 1000px; margin: 0 auto; }
+.contact-info h2 { font-size: 26px; font-weight: 800; color: var(--navy); margin-bottom: 18px; }
+.contact-info p { font-size: 14px; color: var(--text-muted); line-height: 1.8; margin-bottom: 28px; }
+.ci-item { display: flex; gap: 14px; margin-bottom: 20px; align-items: flex-start; }
+.ci-icon {
+  width: 40px; height: 40px; flex-shrink: 0;
+  background: var(--blue-light); border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--blue);
+}
+.ci-item h5 { font-size: 13px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+.ci-item p { font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+.contact-form-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 32px; }
+.contact-form-card h3 { font-size: 18px; font-weight: 700; color: var(--navy); margin-bottom: 22px; }
+
+/* ===== NOTICES PAGE ===== */
+.notices-section { padding: 56px 48px; }
+.notices-section h2 { font-size: 26px; font-weight: 800; color: var(--navy); margin-bottom: 24px; }
+.notice-card {
+  background: #fff; border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 18px 22px;
+  margin-bottom: 12px; display: flex; justify-content: space-between;
+  align-items: center; transition: all 0.18s;
+}
+.notice-card:hover { background: var(--bg-soft); border-color: var(--accent); }
+.notice-card .notice-title { font-size: 14px; font-weight: 600; color: var(--text); }
+.notice-card .notice-date { font-size: 12px; color: var(--text-muted); }
+.notice-badge { background: var(--blue-light); color: var(--blue); font-size: 10px; font-weight: 700; padding: 3px 9px; border-radius: 12px; text-transform: uppercase; }
+
+/* ===== MOBILE HAMBURGER BUTTON ===== */
+.nav-hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 38px; height: 38px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 4px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+.nav-hamburger:hover { background: var(--blue-light); }
+.nav-hamburger span {
+  display: block;
+  width: 22px; height: 2px;
+  background: var(--navy);
+  border-radius: 2px;
+  transition: all 0.3s;
+}
+.nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav-hamburger.open span:nth-child(2) { opacity: 0; }
+.nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* Mobile nav overlay */
+.mobile-nav-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  z-index: 150;
+}
+.mobile-nav-overlay.open { display: block; }
+
+/* Mobile nav drawer */
+.mobile-nav {
+  display: none;
+  position: fixed;
+  top: 68px; left: 0; right: 0;
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 8px 32px rgba(13,27,94,0.13);
+  z-index: 199;
+  padding: 16px 0 20px;
+  max-height: calc(100vh - 68px);
+  overflow-y: auto;
+}
+.mobile-nav.open { display: block; }
+.mobile-nav a, .mobile-nav .mnav-item {
+  display: block;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+  cursor: pointer;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.15s;
+}
+.mobile-nav a:last-child { border-bottom: none; }
+.mobile-nav a:hover, .mobile-nav .mnav-item:hover { background: var(--blue-light); color: var(--navy); }
+.mobile-nav .mnav-group-title {
+  padding: 10px 24px 6px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  background: var(--bg-soft);
+}
+.mobile-nav .mnav-sub { padding-left: 36px; font-size: 13.5px; }
+.mobile-nav .mnav-login {
+  margin: 14px 20px 0;
+  background: var(--navy);
+  color: #fff !important;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 600;
+  border-bottom: none !important;
+}
+.mobile-nav .mnav-login:hover { background: var(--blue-mid) !important; }
+
+/* ===== RESPONSIVE — TABLET (max 1024px) ===== */
+@media (max-width: 1024px) {
+  nav { padding: 0 24px; }
+  .nav-links { gap: 2px; font-size: 12.5px; }
+  .nav-links a, .nav-links .nav-item { padding: 6px 8px; }
+  .section { padding: 56px 28px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; padding-bottom: 16px; }
+  footer { padding: 48px 28px 20px; }
+  .hero { padding: 72px 28px 64px; }
+  .hero h1 { font-size: 40px; }
+  .profile-inner { gap: 36px; }
+  .services-grid { grid-template-columns: repeat(2,1fr); }
+  .platforms-grid { grid-template-columns: repeat(2,1fr); }
+  .board-grid { grid-template-columns: repeat(3,1fr); }
+  .dept-grid { grid-template-columns: repeat(3,1fr); }
+  .values-grid { grid-template-columns: repeat(2,1fr); }
+  .branches-grid { padding: 32px 28px 48px; }
+  .page-hero { padding: 48px 28px; }
+  .story-section { padding: 48px 28px; }
+  .contact-section { padding: 48px 28px; }
+  .download-section { padding: 40px 28px; }
+  .open-account-section { padding: 48px 28px; }
+  .notices-section { padding: 40px 28px; }
+  .dept-section { padding: 40px 28px; }
+  .board-section { padding: 40px 28px; }
+  .vm-section { padding: 40px 28px; }
+  .values-section { padding: 40px 28px; }
+}
+
+/* ===== RESPONSIVE — MOBILE (max 768px) ===== */
+@media (max-width: 768px) {
+  /* Navbar */
+  nav { padding: 0 16px; height: 60px; }
+  .nav-links { display: none; }
+  .nav-hamburger { display: flex; }
+  .mobile-nav { top: 60px; max-height: calc(100vh - 60px); }
+  .nav-logo-text .n1 { font-size: 11px; }
+  .nav-logo-text .n2 { font-size: 9px; }
+  .nav-logo-mark { width: 34px; height: 34px; font-size: 11px; }
+
+  /* Hero */
+  .hero { padding: 52px 18px 48px; }
+  .hero h1 { font-size: 26px; line-height: 1.2; }
+  .hero p { font-size: 14px; margin-bottom: 28px; }
+  .hero-btns { flex-direction: column; align-items: center; gap: 10px; margin-bottom: 40px; }
+  .hero-btn-primary, .hero-btn-outline { width: 100%; max-width: 280px; text-align: center; }
+  .stats-row { gap: 28px; }
+  .stat-item .snum { font-size: 26px; }
+
+  /* Sections */
+  .section { padding: 44px 18px; }
+  .section-center h2 { font-size: 24px; }
+  .page-hero { padding: 40px 18px; }
+  .page-hero h1 { font-size: 26px; }
+  .page-hero p { font-size: 13.5px; }
+
+  /* Services */
+  .services-grid { grid-template-columns: 1fr; gap: 14px; }
+
+  /* Profile */
+  .profile-inner { grid-template-columns: 1fr; gap: 28px; }
+  .profile-btns { flex-direction: column; gap: 10px; }
+  .profile-btns .btn-primary, .profile-btns .btn-outline { text-align: center; }
+
+  /* Platforms */
+  .platforms-grid { grid-template-columns: 1fr; gap: 18px; }
+
+  /* Board */
+  .board-grid { grid-template-columns: repeat(2,1fr); gap: 14px; }
+  .board-section { padding: 32px 18px; }
+
+  /* Departments & Employees */
+  .dept-grid { grid-template-columns: repeat(2,1fr); gap: 14px; }
+  .dept-section { padding: 32px 18px; }
+
+  /* Branches */
+  .branches-grid { grid-template-columns: 1fr; padding: 24px 18px 40px; }
+  .branches-intro { padding: 36px 18px 0; }
+
+  /* Download */
+  .download-section { padding: 32px 18px; }
+  .download-table-wrap { overflow-x: auto; }
+  .download-table { min-width: 520px; }
+
+  /* Our Story */
+  .story-section { padding: 36px 18px; max-width: 100%; }
+  .vm-section { padding: 36px 18px; }
+  .vm-grid { grid-template-columns: 1fr; }
+  .values-section { padding: 36px 18px; }
+  .values-grid { grid-template-columns: repeat(2,1fr); gap: 14px; }
+  .timeline { padding-left: 24px; }
+
+  /* Contact */
+  .contact-section { padding: 36px 18px; }
+  .contact-grid { grid-template-columns: 1fr; gap: 28px; }
+
+  /* Open Account */
+  .open-account-section { padding: 36px 18px; }
+  .form-grid { grid-template-columns: 1fr; }
+
+  /* Notices */
+  .notices-section { padding: 32px 18px; }
+  .notice-card { flex-direction: column; align-items: flex-start; gap: 10px; }
+
+  /* Footer */
+  footer { padding: 40px 18px 16px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 24px; }
+
+  /* Chairman / MD profile */
+  .chairman-profile-inner { flex-direction: column !important; }
+
+  /* Addl grid */
+  .addl-grid { grid-template-columns: 1fr; }
+  .platform-opts { grid-template-columns: 1fr; }
+}
+
+/* ===== RESPONSIVE — SMALL MOBILE (max 480px) ===== */
+@media (max-width: 480px) {
+  .hero h1 { font-size: 22px; }
+  .board-grid { grid-template-columns: repeat(2,1fr); }
+  .dept-grid { grid-template-columns: repeat(2,1fr); }
+  .values-grid { grid-template-columns: 1fr; }
+  .page-hero h1 { font-size: 22px; }
+  .stats-row { gap: 18px; }
+  .stat-item .snum { font-size: 22px; }
+  .stat-item .slbl { font-size: 11px; }
+  .section-center h2 { font-size: 21px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav>
+  <div class="nav-logo" onclick="showPage('home');closeMobileNav()">
+    <div class="nav-logo-mark">BEML</div>
+    <div class="nav-logo-text">
+      <div class="n1">BURIGANGA EQUITY MANAGEMENT LIMITED</div>
+      <div class="n2">TREC# 211, DHAKA STOCK EXCHANGE PLC.</div>
+    </div>
+  </div>
+  <div class="nav-links">
+    <a onclick="showPage('home')">Home</a>
+    <a onclick="showPage('services')">Services</a>
+    <a onclick="showPage('download')">Download</a>
+    <a onclick="showPage('contact')">Contact us</a>
+    <div class="dropdown-wrap">
+      <span class="nav-item has-dropdown">About us</span>
+      <div class="dropdown">
+        <a onclick="showPage('ourstory')">Our Story</a>
+        <a onclick="showPage('employees')">Our Employees</a>
+        <a onclick="showPage('departments')">Head of Departments</a>
+        <a onclick="showPage('bodirectors')">Board of Directors</a>
+        <a onclick="showPage('chairman')">Profile of Chairman</a>
+        <a onclick="showPage('md')">Profile of Managing Director</a>
+        <a onclick="showPage('gallery')">Gallery</a>
+      </div>
+    </div>
+    <a href="https://client.bemlbd.com" target="_blank" class="nav-login">Investor Login</a>
+  </div>
+  <button class="nav-hamburger" id="hamburger" onclick="toggleMobileNav()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Nav Overlay -->
+<div class="mobile-nav-overlay" id="mobileOverlay" onclick="closeMobileNav()"></div>
+
+<!-- Mobile Nav Drawer -->
+<div class="mobile-nav" id="mobileNav">
+  <a onclick="showPage('home');closeMobileNav()">🏠 Home</a>
+  <a onclick="showPage('services');closeMobileNav()">💼 Services</a>
+  <a onclick="showPage('contact');closeMobileNav()">📞 Contact us</a>
+  <a onclick="showPage('download');closeMobileNav()">📥 Download</a>
+  <div class="mnav-group-title">About Us</div>
+  <a class="mnav-sub" onclick="showPage('ourstory');closeMobileNav()">Our Story</a>
+  <a class="mnav-sub" onclick="showPage('employees');closeMobileNav()">Our Employees</a>
+  <a class="mnav-sub" onclick="showPage('departments');closeMobileNav()">Head of Departments</a>
+  <a class="mnav-sub" onclick="showPage('bodirectors');closeMobileNav()">Board of Directors</a>
+  <a class="mnav-sub" onclick="showPage('chairman');closeMobileNav()">Profile of Chairman</a>
+  <a class="mnav-sub" onclick="showPage('md');closeMobileNav()">Profile of Managing Director</a>
+  <a class="mnav-sub" onclick="showPage('gallery');closeMobileNav()">Gallery</a>
+  <a class="mnav-login" href="http://client.bemlbd.com" target="_blank" onclick="closeMobileNav()">🔐 Investor Login</a>
+</div>
+
+<!-- ===== HOME PAGE ===== -->
+<div class="page active" id="page-home">
+  <section class="hero">
+    <div class="hero-bg-circle c1"></div>
+    <div class="hero-bg-circle c2"></div>
+    <div class="hero-badge">Trusted by over 10,000 investors Nationwide</div>
+    <h1>Smart Investing with<br><span>Buriganga Equity Management Limited</span></h1>
+    <p>We provide trading platforms, expert market analysis, and personalized investment strategies to help you achieve your financial goals.</p>
+    <div class="hero-btns">
+      <span class="hero-btn-primary" onclick="showPage('open')">Open BO Account</span>
+      <span class="hero-btn-outline" onclick="showPage('contact')">Contact us</span>
+    </div>
+    <div class="stats-row">
+      <!--div class="stat-item"><div class="snum">6</div><div class="slbl">Branches</div></div-->
+      <div class="stat-item"><div class="snum">10k+</div><div class="slbl">Clients trusted Us</div></div>
+      <div class="stat-item"><div class="snum">16+</div><div class="slbl">Years of Experience</div></div>
+      <div class="stat-item"><div class="snum">24/7</div><div class="slbl">Customer Support</div></div>
+    </div>
+  </section>
+
+  <section class="section section-center">
+    <span class="section-tag">What We Offer</span>
+    <h2>Our Services</h2>
+    <p class="lead">We offer a comprehensive range of financial services to meet the diverse needs of our clients</p>
+    <div class="services-grid">
+      <div class="service-card" onclick="showPage('services')">
+        <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+        <h5>Online Trading</h5>
+        <p>Trade stocks, commodities, and indices with our advanced trading platforms and competitive pricing.</p>
+        <span class="learn-link">Learn more →</span>
+      </div>
+      <div class="service-card" onclick="showPage('services')">
+        <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+        <h5>Wealth Management</h5>
+        <p>Our expert advisors create personalized wealth management strategies to help you grow and protect your assets.</p>
+        <span class="learn-link">Learn more →</span>
+      </div>
+      <div class="service-card" onclick="showPage('services')">
+        <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+        <h5>Investment Research</h5>
+        <p>Access in-depth market analysis, research reports, and investment insights from our team of experts.</p>
+        <span class="learn-link">Learn more →</span>
+      </div>
+      <div class="service-card" onclick="showPage('services')">
+        <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+        <h5>Financial Roadmapping</h5>
+        <p>Chart your financial future with a customized roadmap that aligns your investments, savings, and goals.</p>
+        <span class="learn-link">Learn more →</span>
+      </div>
+      <div class="service-card" onclick="showPage('services')">
+        <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <h5>Portfolio Management</h5>
+        <p>Let our experts manage your investment portfolio with strategies tailored to your financial goals.</p>
+        <span class="learn-link">Learn more →</span>
+      </div>
+      <div class="service-card" onclick="showPage('services')">
+        <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h5>Corporate Advisory</h5>
+        <p>We provide strategic financial advice to corporations, institutions, and high-net-worth individuals.</p>
+        <span class="learn-link">Learn more →</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section profile-section">
+    <div class="profile-inner">
+      <div class="profile-text">
+        <span class="section-tag">Who We Are</span>
+        <h2>Corporate Profile</h2>
+        <p style="text-align: justify;">Buriganga Equity Management Ltd. is a leading financial services provider, serving clients across Bangladesh.</p>
+        <p style="text-align: justify;">Established in 2016, Buriganga Equity Management Ltd. has grown to become a trusted name in the nation's financial services industry. We are committed to providing our clients in every corner of Bangladesh with innovative investment solutions and exceptional service.</p>
+        <p style="text-align: justify;">Our team of experienced Bangladeshi professionals combines deep local market knowledge with cutting-edge technology to deliver superior results. We operate with integrity, transparency, and a client-first approach.</p>
+        <div class="profile-btns">
+          <span class="btn-primary" onclick="showPage('ourstory')">Learn More</span>
+          <a href="https://bemlbd.com/download/brochure.pptx" class="btn-outline" target="_blank">Company Profile</a>
+        </div>
+      </div>
+      <div class="vision-card">
+        <h4>Vision &amp; Mission</h4>
+        <div class="vm-block">
+          <h5>Our Vision</h5>
+          <p style="text-align: justify;"> To be the most trusted and innovative financial services partner for investors nationwide.</p>
+        </div>
+        <div class="vm-block">
+          <h5>Our Mission</h5>
+          <p style="margin-bottom:8px;">To empower our clients to achieve their financial goals through:</p>
+          <ul>
+            <li>Cutting-edge trading technology</li>
+            <li>Expert market analysis and insights</li>
+            <li>Personalized investment strategies</li>
+            <li>Exceptional client service</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-center">
+    <span class="section-tag">Technology</span>
+    <h2>Advanced Trading Platforms</h2>
+    <p class="lead">Experience seamless trading with our cutting-edge platforms designed for both beginners and professional traders</p>
+    <div class="platforms-grid">
+      <div class="platform-card">
+        <div class="platform-img" style="background:linear-gradient(135deg,#0d1b5e,#1565C0);">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8M12 17v4"/></svg>
+        </div>
+        <div class="platform-body">
+          <h5>WebTrader</h5>
+          <p>Trade directly from your browser with our powerful web-based platform. No downloads required.</p>
+          <ul class="pf-features">
+            <li>Real-time market data</li>
+            <li>Advanced charting tools</li>
+            <li>One-click trading</li>
+          </ul>
+          <div class="platform-actions">
+            <a href="http://client.bemlbd.com" target="_blank" class="pf-btn">Access Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="platform-card">
+        <div class="platform-img" style="background:linear-gradient(135deg,#00695C,#00897B);">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18" stroke-width="3"/></svg>
+        </div>
+        <div class="platform-body">
+          <h5>Mobile Trading</h5>
+          <p>Trade on the go with our feature-rich mobile app, available for iOS and Android devices.</p>
+          <ul class="pf-features">
+            <li>Biometric login</li>
+            <li>Price alerts</li>
+            <li>Portfolio tracking</li>
+          </ul>
+          <div class="platform-actions">
+            <a href="https://apps.apple.com/us/app/dse-mobile/id1118838624" target="_blank" class="pf-btn-sm">App Store</a>
+            <a href="https://play.google.com/store/search?q=dse+mobile&c=apps&pli=1" target="_blank" class="pf-btn-sm">Google Play</a>
+          </div>
+        </div>
+      </div>
+      <div class="platform-card">
+        <div class="platform-img" style="background:linear-gradient(135deg,#4A148C,#7B1FA2);">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 20h8M12 18v2"/><polyline points="7 10 12 7 17 10 12 13"/></svg>
+        </div>
+        <div class="platform-body">
+          <h5>Desktop Platform</h5>
+          <p>Our advanced desktop platform offers professional tools and features for serious traders.</p>
+          <ul class="pf-features">
+            <li>Advanced charting</li>
+            <li>Multi-monitor support</li>
+            <li>Algorithmic trading</li>
+          </ul>
+          <div class="platform-actions">
+            <a href="http://client.bemlbd.com" target="_blank" class="pf-btn">Access Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="newsletter-strip">
+    <h3>Stay Updated with Market Insights</h3>
+    <p>Subscribe to our newsletter and receive the latest market analysis, trading ideas, and exclusive offers directly to your inbox.</p>
+    <div class="nl-form">
+      <input type="email" placeholder="Enter your email address">
+      <button onclick="alert('Thank you for subscribing!')">Subscribe</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SERVICES PAGE ===== -->
+<div class="page" id="page-services">
+  <div class="page-hero">
+    <h1>Our Services</h1>
+    <p>Comprehensive financial solutions tailored to meet your investment needs</p>
+  </div>
+  <div class="services-section">
+    <div style="text-align:center;margin-bottom:48px;">
+      <h2>Comprehensive Financial Services</h2>
+      <p class="sub" style="font-size:15px;color:var(--text-muted);">We offer a wide range of services to help you achieve your financial goals</p>
+    </div>
+
+    <div class="svc-group">
+      <div class="svc-group-title">BO Account Opening</div>
+      <div class="svc-cards-grid">
+        <div class="svc-detail-card">
+          <h5>BO Account Open (For Individual &amp; Joint)</h5>
+          <p style="text-align: justify;">A cash trading account for individuals is a simple and efficient brokerage product offered by Buriganga Equity Management Ltd. (BEML).</p>
+          <div class="doc-list-title">Required Documents:</div>
+          <ul class="doc-list">
+            <li>Three copies of passport size photographs of Applicant(s)</li>
+            <li>Photo copy of National ID Card/Passport</li>
+            <li>Photo copy of Bank Statement/Cheque Leaf</li>
+            <li>Two copies of photographs of nominee</li>
+            <li>ETIN certificate of the individual applicant (Optional)</li>
+          </ul>
+          <div class="dl-btns"><span class="dl-btn" onclick="showPage('open')">Open Account</span></div>
+        </div>
+        <div class="svc-detail-card">
+          <h5>BO Account Open (For NRB)</h5>
+          <p style="text-align: justify;">Buriganga Equity Management Ltd. has designed a trading account for Bangladeshi citizens living abroad who are willing to take exposure to the fast-growing capital market of Bangladesh.</p>
+          <div class="doc-list-title">Required Documents:</div>
+          <ul class="doc-list">
+            <li>Three copies of passport size photographs</li>
+            <li>Photocopy of Passport (with valid visa)</li>
+            <li>Copy of Service agreement/Work permit</li>
+            <li>Foreign Currency Bank account certificate</li>
+            <li>Agreement of POA on Non-Judicial stamp</li>
+          </ul>
+          <div class="dl-btns"><span class="dl-btn" onclick="showPage('open')">Open Account</span></div>
+        </div>
+        <div class="svc-detail-card">
+          <h5>BO Account Open (For Foreigner)</h5>
+          <p style="text-align: justify;">Trading account for foreign institutions is a signature brokerage product designed by Buriganga Equity Management Ltd. for international broking firms and fund managers.</p>
+          <div class="doc-list-title">Required Documents:</div>
+          <ul class="doc-list">
+            <li>Board Resolution for Opening Trading Account</li>
+            <li>Memorandum &amp; Articles of Association</li>
+            <li>Certificate of Incorporation</li>
+            <li>Legal documents showcasing list of directors</li>
+            <li>Standard Brokerage Service Agreement</li>
+          </ul>
+          <div class="dl-btns"><span class="dl-btn" onclick="showPage('open')">Open Account</span></div>
+        </div>
+        <div class="svc-detail-card">
+          <h5>BO Account Open (For Institution)</h5>
+          <p style="text-align: justify;">Buriganga Equity Management Ltd. offers the simplest solution for local institutions and body corporates who want efficient portfolio construction with equity stocks, bonds, Sukuks, and other listed securities.</p>
+          <div class="doc-list-title">Required Documents:</div>
+          <ul class="doc-list">
+            <li>Board Resolution for Opening Account</li>
+            <li>Trade License</li>
+            <li>Memorandum &amp; Articles of Association</li>
+            <li>Certificate of Incorporation</li>
+            <li>Form X, XII (includes the list of directors)</li>
+          </ul>
+          <div class="dl-btns"><span class="dl-btn" onclick="showPage('open')">Open Account</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="svc-group">
+      <div class="svc-group-title">Mobile and Desktop Trade Service</div>
+      <div class="svc-wide-card">
+        <h5>Mobile Trading Platform</h5>
+        <p>Dhaka Stock Exchange (DSE) has implemented a Centralized Order Management System 'DSE-FlexTP' for the TREC holders of the Exchange to manage their orders.</p>
+        <div class="doc-list-title">Platform Options:</div>
+        <ul class="platform-opts">
+          <li>DSE-Mobile VIP - Professional management of orders</li>
+          <li>DSE-Mobile Trader - Self-management of orders</li>
+          <li>DSE-Mobile Biz Owner - For dealer accounts</li>
+          <li>DSE-Investor - HTML-5 compatible browser platform</li>
+        </ul>
+        <div class="dl-btns">
+          <a href="https://play.google.com/store/search?q=dse+mobile&c=apps" target="_blank" class="dl-btn">Download Android App</a>
+          <a href="https://apps.apple.com/us/app/dse-mobile/id1118838624" target="_blank" class="dl-btn">Download iOS App</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="svc-group">
+      <div class="svc-group-title">Additional Services</div>
+      <div class="addl-grid">
+        <div class="svc-detail-card">
+          <h5>IPO Application Service</h5>
+          <p>All clients of Buriganga Equity Management Ltd. can participate in IPO applications of Dhaka Stock Exchange (DSE) subject to specific conditions.</p>
+          <ul class="doc-list">
+            <li>Minimum portfolio value requirements</li>
+            <li>Minimum ledger balance requirements</li>
+            <li>Nominal application and withdrawal fees</li>
+          </ul>
+        </div>
+        <div class="svc-detail-card">
+          <h5>BEFTN Payment Service</h5>
+          <p>All customers of Buriganga Equity Management Ltd. can receive/withdraw funds through Bangladesh Electronic Fund Transfer Network (BEFTN).</p>
+        </div>
+        <div class="svc-detail-card">
+          <h5>Online Deposit Facility</h5>
+          <p>All customers of Buriganga Equity Management Ltd. can deposit money/fund transfer through multiple electronic channels.</p>
+          <ul class="doc-list">
+            <li>BEFTN transfers</li>
+            <li>RTGS transfers</li>
+            <li>NPSB transfers</li>
+          </ul>
+        </div>
+        <div class="svc-detail-card">
+          <h5>CDBL DP Service</h5>
+          <p>DP Services are a range of services a BO account holder is entitled to get from their Broker (DP). The services are fully guided by CDBL by-laws.</p>
+          <ul class="doc-list">
+            <li>BO Account Opening and Maintenance</li>
+            <li>Transfer and Transmission of Shares</li>
+            <li>Pledge and Unpledge of Shares</li>
+            <li>Freeze and Unfreeze of Shares</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== BRANCHES PAGE >
+<div class="page" id="page-branches">
+  <div class="page-hero">
+    <h1>Our Branch Offices</h1>
+    <p>Find our branch offices across the country for all your share trading needs</p>
+  </div>
+  <div class="branches-intro">
+    <h2>Our Network</h2>
+    <p>We have established branches nationwide to serve you better</p>
+  </div>
+  <div class="branches-grid">
+    <div class="branch-card">
+      <div class="branch-img"><img src="https://sfml-bd.com/images/motijheel.jpg" alt="Head Office" onerror="this.parentElement.innerHTML='<div class=branch-img-fallback><svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'1.5\'><path d=\'M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\'/><polyline points=\'9 22 9 12 15 12 15 22\'/></svg></div>'"></div>
+      <div class="branch-body">
+        <span class="branch-tag">Head Office</span>
+        <h3>Head Office</h3>
+        <ul class="branch-info">
+          <li><span class="bi-icon">📍</span> BDDL Wahed Tower, Level-9, 94 Motijheel C/A, Dhaka-1000</li>
+          <li><span class="bi-icon">📞</span> 096-1717-1418, 01988805535</li>
+          <li><span class="bi-icon">✉️</span> info@sfml-bd.com</li>
+        </ul>
+        <a href="https://maps.app.goo.gl/diV6a3gsuViWHrou7" target="_blank" class="branch-dir-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Get Directions
+        </a>
+      </div>
+    </div>
+    <div class="branch-card">
+      <div class="branch-img"><img src="https://sfml-bd.com/images/faridpur.jpg" alt="Faridpur" onerror="this.parentElement.innerHTML='<div class=branch-img-fallback><svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'1.5\'><path d=\'M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\'/></svg></div>'"></div>
+      <div class="branch-body">
+        <span class="branch-tag">Branch</span>
+        <h3>Faridpur Branch</h3>
+        <ul class="branch-info">
+          <li><span class="bi-icon">📍</span> Razzak Plaza (2nd Floor), Thana Road, Kath Potti, Kotowali, Faridpur</li>
+          <li><span class="bi-icon">📞</span> 01720-373399, 01712-159194</li>
+          <li><span class="bi-icon">✉️</span> fb@sfml-bd.com</li>
+        </ul>
+        <a href="https://maps.app.goo.gl/LTgWzjDsu4qa2y8g6" target="_blank" class="branch-dir-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Get Directions</a>
+      </div>
+    </div>
+    <div class="branch-card">
+      <div class="branch-img"><img src="https://sfml-bd.com/images/narayanganj.jpg" alt="Narayangonj" onerror="this.parentElement.innerHTML='<div class=branch-img-fallback><svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'1.5\'><path d=\'M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\'/></svg></div>'"></div>
+      <div class="branch-body">
+        <span class="branch-tag">Branch</span>
+        <h3>Narayangonj Branch</h3>
+        <ul class="branch-info">
+          <li><span class="bi-icon">📍</span> Dream Point, Rajuk Plot-02, B.B Road, Chashara, Narayangonj</li>
+          <li><span class="bi-icon">📞</span> 01673-900271, 01677-121312</li>
+          <li><span class="bi-icon">✉️</span> nb@sfml-bd.com</li>
+        </ul>
+        <a href="https://maps.app.goo.gl/emusHJqeqYUkMoXdA" target="_blank" class="branch-dir-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Get Directions</a>
+      </div>
+    </div>
+    <div class="branch-card">
+      <div class="branch-img"><img src="https://sfml-bd.com/images/sylhet.jpg" alt="Sylhet" onerror="this.parentElement.innerHTML='<div class=branch-img-fallback><svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'1.5\'><path d=\'M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\'/></svg></div>'"></div>
+      <div class="branch-body">
+        <span class="branch-tag">Branch</span>
+        <h3>Sylhet Branch</h3>
+        <ul class="branch-info">
+          <li><span class="bi-icon">📍</span> 903, Sylhet Millenium (10th Floor), Zindabazar, Sylhet</li>
+          <li><span class="bi-icon">📞</span> 01712-639540</li>
+          <li><span class="bi-icon">✉️</span> sb@sfml-bd.com</li>
+        </ul>
+        <a href="https://maps.app.goo.gl/yqaWQYmvKvbH2GcW7" target="_blank" class="branch-dir-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Get Directions</a>
+      </div>
+    </div>
+    <div class="branch-card">
+      <div class="branch-img"><img src="https://sfml-bd.com/images/patuakhali.jpg" alt="Patuakhali" onerror="this.parentElement.innerHTML='<div class=branch-img-fallback><svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'1.5\'><path d=\'M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\'/></svg></div>'"></div>
+      <div class="branch-body">
+        <span class="branch-tag">Branch</span>
+        <h3>Patuakhali Branch</h3>
+        <ul class="branch-info">
+          <li><span class="bi-icon">📍</span> Sagar Konnya Police Club Super Market (1st Fl), Room-2, Mohila College Road, Patuakhali</li>
+          <li><span class="bi-icon">📞</span> 01756223424</li>
+          <li><span class="bi-icon">✉️</span> pb@sfml-bd.com</li>
+        </ul>
+        <a href="https://maps.app.goo.gl/jCCvjB4obgd7TjXj7" target="_blank" class="branch-dir-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Get Directions</a>
+      </div>
+    </div>
+    <div class="branch-card">
+      <div class="branch-img"><img src="https://sfml-bd.com/images/mirpur.png" alt="Mirpur" onerror="this.parentElement.innerHTML='<div class=branch-img-fallback><svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'1.5\'><path d=\'M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\'/></svg></div>'"></div>
+      <div class="branch-body">
+        <span class="branch-tag">Branch</span>
+        <h3>Mirpur Branch</h3>
+        <ul class="branch-info">
+          <li><span class="bi-icon">📍</span> 231, Central Plaza (2nd Floor), Room No-C1, Begum Rokeya Sharani, Mirpur-10, Dhaka</li>
+          <li><span class="bi-icon">📞</span> 01984-644928, 01988-805519</li>
+          <li><span class="bi-icon">✉️</span> mb@sfml-bd.com</li>
+        </ul>
+        <a href="https://maps.app.goo.gl/nk57tUhHMtciHvh7A" target="_blank" class="branch-dir-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Get Directions</a>
+      </div>
+    </div>
+    <div class="branch-card">
+      <div class="branch-img"><img src="https://sfml-bd.com/images/eastern.jpg" alt="Eastern Plaza" onerror="this.parentElement.innerHTML='<div class=branch-img-fallback><svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'1.5\'><path d=\'M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\'/></svg></div>'"></div>
+      <div class="branch-body">
+        <span class="branch-tag">Branch</span>
+        <h3>Eastern Plaza Branch</h3>
+        <ul class="branch-info">
+          <li><span class="bi-icon">📍</span> Eastern Plaza Shopping &amp; Commercial Complex, Level-6, Room-G/33, 70 Bir Uttam C.R Dutta Road, Hatirpool, Dhaka-1205</li>
+          <li><span class="bi-icon">📞</span> 01711-367218, 01776-180180</li>
+          <li><span class="bi-icon">✉️</span> hb@sfml-bd.com</li>
+        </ul>
+        <a href="https://maps.app.goo.gl/pQxirDLpA4Bqz1eSA" target="_blank" class="branch-dir-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Get Directions</a>
+      </div>
+    </div>
+    <div class="branch-card">
+      <div class="branch-img"><img src="https://sfml-bd.com/images/dse.jpg" alt="Extension of Head Office" onerror="this.parentElement.innerHTML='<div class=branch-img-fallback><svg viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'currentColor\' stroke-width=\'1.5\'><path d=\'M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\'/></svg></div>'"></div>
+      <div class="branch-body">
+        <span class="branch-tag">Extension</span>
+        <h3>Extension of Head Office</h3>
+        <ul class="branch-info">
+          <li><span class="bi-icon">📍</span> Room # 610 (5th Floor), DSE Building, 9/F Motijheel C/A, Dhaka-1000</li>
+          <li><span class="bi-icon">📞</span> 01988-805534, 01727-526032</li>
+          <li><span class="bi-icon">✉️</span> ext1@bemlbd.com</li>
+        </ul>
+        <a href="https://maps.app.goo.gl/fyPbAZPKGnDXfru28" target="_blank" class="branch-dir-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Get Directions</a>
+      </div>
+    </div>
+  </div>
+</div===== -->
+
+<!-- ===== DOWNLOAD PAGE ===== -->
+<div class="page" id="page-download">
+  <div class="page-hero">
+    <h1>Download Center</h1>
+    <p>Access all the forms and applications you need to start your investment journey with Buriganga Equity Management Ltd.</p>
+  </div>
+  <div class="download-section">
+    <h2>Available Downloads</h2>
+    <p class="dsub">Find all the necessary forms and applications for your trading account</p>
+    <div class="download-table-wrap">
+      <table class="download-table">
+        <thead>
+          <tr>
+            <th style="width:60px;">SL</th>
+            <th>Name of the Form</th>
+            <th style="width:200px;">Actions</th>
+          </tr>
+        </thead>
+        <tbody id="download-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ===== OUR STORY PAGE ===== -->
+<div class="page" id="page-ourstory">
+  <div class="page-hero">
+    <div class="breadcrumb"><a onclick="showPage('home')">Home</a><span>/</span><span>About us</span><span>/</span><span>Our Story</span></div>
+    <h1>Our Story</h1>
+  </div>
+  <div class="story-section">
+    <div class="story-who">
+      <h2>Company Profile</h2>
+      <p style="font-size:13px;color:var(--text-muted);margin-bottom:18px;font-style:italic;">A legacy of trust and excellence in financial services</p>
+      <h3 style="font-size:18px;font-weight:700;color:var(--navy);margin-bottom:14px;">Who We Are</h3>
+      <p style="text-align: justify;">Buriganga Equity Management Ltd. is a premier financial services provider with TREC# 211 from the Dhaka Stock Exchange PLC. Since our establishment in 2016, we have been at the forefront of Bangladesh's financial sector, serving a diverse clientele with integrity, expertise, and innovation.</p>
+      <p style="text-align: justify;">Our company was founded on the principle of making sophisticated investment services accessible to all Bangladeshi investors. What began as a modest operation has grown into a respected financial institution with multiple branches across the country, serving over 10,000 clients.</p>
+      <p style="text-align: justify;">At Buriganga Equity Management Ltd., we combine deep local market knowledge with global best practices to deliver exceptional value to our clients. Our team of experienced professionals is dedicated to helping investors navigate the complexities of the financial markets and achieve their investment goals.</p>
+    </div>
+    <div class="timeline-section">
+      <h2>Our Journey</h2>
+      <div class="timeline">
+        <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2016</div><div class="tl-title">Foundation</div><div class="tl-desc">Buriganga Equity Management Ltd. was established with a vision to democratize investment services in Bangladesh.</div></div>
+        <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2018</div><div class="tl-title">Expansion</div><div class="tl-desc">Start opening our branches, expanding our reach to serve more clients across different regions.</div></div>
+        <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2019</div><div class="tl-title">Digital Transformation</div><div class="tl-desc">Launched our online trading platform, revolutionizing how clients access the stock market.</div></div>
+        <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2023</div><div class="tl-title">10,000 Clients</div><div class="tl-desc">Reached the milestone of serving over 25,000 investors across our 8 branches.</div></div>
+        <div class="tl-item"><div class="tl-dot"></div><div class="tl-year">2025</div><div class="tl-title">Digital Platform Compliance Upgrade</div><div class="tl-desc">Completed a significant upgrade of our digital trading platform to meet all new DSE governance and operational guidelines.</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="vm-section">
+    <h2>Vision &amp; Mission</h2>
+    <p style="text-align:center;color:var(--text-muted);font-size:14px;margin-bottom:32px;">Guiding principles that drive our success</p>
+    <div class="vm-grid">
+      <div class="vm-card">
+        <h3>Our Vision</h3>
+        <p style="text-align: justify;">To be Bangladesh's most trusted and innovative financial services partner, empowering investors to achieve their financial aspirations through cutting-edge technology, expert guidance, and unwavering integrity.</p>
+        <p style="text-align: justify;">We envision a future where every Bangladeshi has access to sophisticated investment tools and knowledge, enabling them to build wealth and secure their financial future with confidence.</p>
+      </div>
+      <div class="vm-card">
+        <h3>Our Mission</h3>
+        <p>Our mission is to democratize access to financial markets by providing:</p>
+        <ul>
+          <li>User-friendly trading platforms for all experience levels</li>
+          <li>Comprehensive market research and actionable insights</li>
+          <li>Personalized investment strategies aligned with client goals</li>
+          <li>Exceptional customer service with transparency and integrity</li>
+          <li>Financial education to empower informed decision-making</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="values-section">
+    <h2>Our Core Values</h2>
+    <p style="text-align:center;color:var(--text-muted);font-size:14px;margin-bottom:32px;">The principles that guide everything we do</p>
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h4>Integrity</h4>
+        <p style="text-align: justify;">We maintain the highest ethical standards in all our interactions, ensuring transparency and trust with our clients.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <h4>Innovation</h4>
+        <p style="text-align: justify;">We continuously evolve our services and platforms to provide cutting-edge solutions for our clients' needs.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div>
+        <h4>Client Focus</h4>
+        <p style="text-align: justify;">Our clients' success is our success. We prioritize their needs and goals in everything we do.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
+        <h4>Expertise</h4>
+        <p style="text-align: justify;">We invest in continuous learning to maintain our position as industry experts and trusted advisors.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== BOARD OF DIRECTORS PAGE ===== -->
+<div class="page" id="page-bodirectors">
+  <div class="page-hero">
+    <h1>Board of Directors</h1>
+    <p>Meet the experienced leadership team guiding Buriganga Equity Management Ltd. towards excellence</p>
+  </div>
+  <div class="board-section">
+    <div class="board-grid" id="board-grid"></div>
+  </div>
+</div>
+
+<!-- ===== DEPARTMENTS PAGE ===== -->
+<div class="page" id="page-departments">
+  <div class="page-hero">
+    <h1>Head of Departments</h1>
+    <p>Meet the experienced leaders who drive excellence across all departments</p>
+  </div>
+  <div class="dept-section">
+    <h2>Our Department Leaders</h2>
+    <p class="dsub">Expert leadership guiding our company to new heights of success</p>
+    <div class="dept-grid" id="dept-grid"></div>
+  </div>
+</div>
+
+<!-- ===== EMPLOYEES PAGE ===== -->
+<div class="page" id="page-employees">
+  <div class="page-hero">
+    <h1>Our Employees</h1>
+    <p>The dedicated team behind Buriganga Equity Management Ltd.'s success</p>
+  </div>
+  <div class="dept-section">
+    <h2>Our Team Members</h2>
+    <p class="dsub">Meet the talented professionals who make Buriganga Equity Management Ltd. exceptional</p>
+    <div class="dept-grid" id="emp-grid"></div>
+  </div>
+</div>
+
+<!-- ===== CHAIRMAN PAGE ===== -->
+<div class="page" id="page-chairman">
+  <div class="page-hero">
+    <div class="breadcrumb"><a onclick="showPage('home')">Home</a><span>/</span><span>About us</span><span>/</span><span>Profile of Chairman</span></div>
+    <h1>Profile of Chairman</h1>
+  </div>
+  <div style="padding:clamp(24px,5vw,64px) clamp(18px,4vw,48px);">
+    <div style="max-width:800px;margin:0 auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;">
+      <div class="chairman-profile-inner" style="display:flex;flex-wrap:wrap;gap:28px;padding:clamp(20px,4vw,36px);align-items:flex-start;">
+        <div style="flex-shrink:0;">
+          <img src="https://bemlbd.com/images/directors/pradip_kumar_das.png" alt="Chairman" style="width:clamp(110px,30vw,160px);height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:10px;border:3px solid var(--blue-light);" onerror="this.style.display='none'">
+        </div>
+        <div style="flex:1;min-width:200px;">
+          <div style="font-size:11px;color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:0.6px;margin-bottom:6px;">Chairman</div>
+          <h2 style="font-size:clamp(20px,4vw,26px);font-weight:800;color:var(--navy);margin-bottom:16px;">Mr. Pradip Kumar Das</h2>
+          <p style="font-size:14.5px;color:var(--text-muted);line-height:1.85;margin-bottom:12px;">Mr. Pradip Kumar Das is the Chairman of Buriganga Equity Management Ltd.. He is the Director of Provati Insurance Company Ltd. He is the Chairman of Suchana Agro Products Ltd, Partner of A. P. S Trade link &amp; also the proprietor of Suchana Inpex Company.</p>
+          <p style="font-size:14.5px;color:var(--text-muted);line-height:1.85;">He has an excellent business background with modern business acumen. He is associated with various socio-cultural activities.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== MD PAGE ===== -->
+<div class="page" id="page-md">
+  <div class="page-hero">
+    <div class="breadcrumb"><a onclick="showPage('home')">Home</a><span>/</span><span>About us</span><span>/</span><span>Profile of Managing Director</span></div>
+    <h1>Profile of Managing Director</h1>
+  </div>
+  <div style="padding:clamp(24px,5vw,64px) clamp(18px,4vw,48px);">
+    <div style="max-width:800px;margin:0 auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;">
+      <div class="chairman-profile-inner" style="display:flex;flex-wrap:wrap;gap:28px;padding:clamp(20px,4vw,36px);align-items:flex-start;">
+        <div style="flex-shrink:0;">
+          <img src="https://bemlbd.com/images/directors/rafiqul.jpg" alt="MD" style="width:clamp(110px,30vw,160px);height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:10px;border:3px solid var(--blue-light);" onerror="this.style.display='none'">
+        </div>
+        <div style="flex:1;min-width:200px;">
+          <div style="font-size:11px;color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:0.6px;margin-bottom:6px;">Managing Director</div>
+          <h2 style="font-size:clamp(20px,4vw,26px);font-weight:800;color:var(--navy);margin-bottom:16px;">Md. Rafiqul Islam</h2>
+          <p style="font-size:14.5px;color:var(--text-muted);line-height:1.85;margin-bottom:12px;">Mr. Md. Rafiqul Islam is the Managing Director of Buriganga Equity Management Ltd.. He has extensive experience in Bangladesh's capital markets and leads the company with a forward-thinking vision.</p>
+          <p style="font-size:14.5px;color:var(--text-muted);line-height:1.85;">Under his leadership, Buriganga Equity Management Ltd. has grown to serve over 25,000 investors nationwide with 6+ branch offices across Bangladesh.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== GALLERY PAGE ===== -->
+<div class="page" id="page-gallery">
+  <div class="page-hero">
+    <h1>Gallery</h1>
+    <p>A visual journey through Buriganga Equity Management Ltd.</p>
+  </div>
+  <div style="padding:clamp(28px,5vw,56px) clamp(18px,4vw,48px);">
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;">
+      <div style="border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;background:linear-gradient(135deg,var(--navy),var(--blue-mid));display:flex;align-items:center;justify-content:center;"><img src="https://bemlbd.com/images/motijheel.jpg" style="width:100%;height:100%;object-fit:cover;" onerror="this.parentElement.style.background='linear-gradient(135deg,#1a237e,#1565C0)'"></div>
+      <div style="border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;background:linear-gradient(135deg,var(--navy),var(--blue-mid));"><img src="https://bemlbd.com/images/faridpur.jpg" style="width:100%;height:100%;object-fit:cover;" onerror="this.parentElement.style.background='linear-gradient(135deg,#0d5c5c,#0d9c7c)'"></div>
+      <div style="border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;background:linear-gradient(135deg,var(--navy),var(--blue-mid));"><img src="https://bemlbd.com/images/narayanganj.jpg" style="width:100%;height:100%;object-fit:cover;" onerror="this.parentElement.style.background='linear-gradient(135deg,#4A148C,#7B1FA2)'"></div>
+      <div style="border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;background:linear-gradient(135deg,var(--navy),var(--blue-mid));"><img src="https://bemlbd.com/images/sylhet.jpg" style="width:100%;height:100%;object-fit:cover;" onerror="this.parentElement.style.background='linear-gradient(135deg,#1b4f1b,#2e7d32)'"></div>
+      <div style="border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;background:linear-gradient(135deg,var(--navy),var(--blue-mid));"><img src="https://bemlbd.com/images/patuakhali.jpg" style="width:100%;height:100%;object-fit:cover;" onerror="this.parentElement.style.background='linear-gradient(135deg,#7c4e00,#bf6f00)'"></div>
+      <div style="border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;background:linear-gradient(135deg,var(--navy),var(--blue-mid));"><img src="https://bemlbd.com/images/dse.jpg" style="width:100%;height:100%;object-fit:cover;" onerror="this.parentElement.style.background='linear-gradient(135deg,#880e4f,#c2185b)'"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== OPEN BO ACCOUNT PAGE ===== -->
+<div class="page" id="page-open">
+  <div class="page-hero">
+    <h1>Open BO Account</h1>
+    <p>Start your investment journey with Buriganga Equity Management Ltd. today</p>
+  </div>
+  <div class="open-account-section">
+    <h2>Account Opening Form</h2>
+    <p class="lead">Fill in your details below and our team will contact you to complete the account opening process.</p>
+    <div class="account-form">
+      <div class="form-grid">
+        <div class="form-group"><label>First Name</label><input type="text" placeholder="Enter your first name"></div>
+        <div class="form-group"><label>Last Name</label><input type="text" placeholder="Enter your last name"></div>
+        <div class="form-group"><label>Email Address</label><input type="email" placeholder="your@email.com"></div>
+        <div class="form-group"><label>Mobile Number</label><input type="tel" placeholder="+880 1XXX-XXXXXX"></div>
+        <div class="form-group"><label>National ID / Passport No.</label><input type="text" placeholder="Enter your NID or passport number"></div>
+        <div class="form-group"><label>Account Type</label><select><option>Individual Account</option><option>Joint Account</option><option>NRB Account</option><option>Foreign Account</option><option>Institutional Account</option></select></div>
+        <div class="form-group full"><label>Residential Address</label><input type="text" placeholder="Enter your full residential address"></div>
+        <div class="form-group"><label>Date of Birth</label><input type="date"></div>
+        <div class="form-group"><label>Bank Name</label><input type="text" placeholder="Your bank name"></div>
+        <div class="form-group"><label>Bank Account Number</label><input type="text" placeholder="Your bank account number"></div>
+        <div class="form-group"><label>Bank Routing Number</label><input type="text" placeholder="Your bank routing number"></div>
+        <div class="form-group full"><label>Message / Additional Notes</label><textarea placeholder="Any additional information..."></textarea></div>
+      </div>
+      <div class="form-submit">
+        <span class="btn-primary" style="padding:13px 32px;font-size:15px;" onclick="alert('Your application has been submitted! Our team will contact you within 24 hours.')">Submit Application</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CONTACT PAGE ===== -->
+<div class="page" id="page-contact">
+  <div class="page-hero">
+    <h1>Contact Us</h1>
+    <p>Get in touch with our team for any queries or assistance</p>
+  </div>
+  <div class="contact-section">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h2>Get In Touch</h2>
+        <p>We're here to help you with all your investment needs. Reach out to us through any of the channels below.</p>
+        <div class="ci-item">
+          <div class="ci-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><h5>Address</h5><p>Stock Exchange Building, Roon# 211 <br> 9/F Motijheel C/A, Dhaka-1000.</p></div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <div><h5>Phone</h5><p>02-57165307, 02-57165307 <br>01722-163778</p></div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div><h5>Email</h5><p>info@bemlbd.com, bemldse211@gmail.com </p></div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <div><h5>Office Hours</h5><p>Sunday to Thursday<br>9:00 AM – 5:30 PM</p></div>
+        </div>
+      </div>
+      <div class="contact-form-card">
+        <h3>Send Us a Message</h3>
+        <div style="display:flex;flex-direction:column;gap:14px;">
+          <div class="form-group"><label>Full Name</label><input type="text" placeholder="Your full name"></div>
+          <div class="form-group"><label>Email</label><input type="email" placeholder="your@email.com"></div>
+          <div class="form-group"><label>Subject</label><input type="text" placeholder="How can we help?"></div>
+          <div class="form-group"><label>Message</label><textarea style="min-height:120px;" placeholder="Write your message here..."></textarea></div>
+          <span class="btn-primary" style="text-align:center;cursor:pointer;" onclick="alert('Message sent! We will respond within 1 business day.')">Send Message</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Find Us Map Section -->
+  <div style="padding: 0 clamp(18px,4vw,48px) clamp(40px,5vw,64px);">
+    <div style="text-align:center;margin-bottom:28px;">
+      <h2 style="font-size:clamp(22px,4vw,30px);font-weight:800;color:var(--navy);margin-bottom:10px;">Find Out Us</h2>
+      <div style="width:48px;height:3px;background:var(--blue);border-radius:2px;margin:0 auto 14px;"></div>
+      <p style="font-size:14px;color:var(--text-muted);">Visit Our Head Office</p>
+    </div>
+    <div style="border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--border);box-shadow:0 4px 24px rgba(13,27,94,0.08);">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d519.7377483531094!2d90.42123043314852!3d23.722558294494405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b851e866e4b5%3A0xeaf364994b42e2f2!2sStock%20Exchange%20Building%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1780838294303!5m2!1sen!2sbd"
+        width="100%"
+        height="420"
+        style="border:0;display:block;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="BEML Head Office — Stock Exchange Building, Roon# 211, 9/F Motijheel C/A, Dhaka-1000.">
+      </iframe>
+    </div>
+    <div style="text-align:center;margin-top:18px;">
+      <a href="https://maps.app.goo.gl/diV6a3gsuViWHrou7" target="_blank"
+        style="display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;padding:11px 28px;border-radius:8px;font-size:13.5px;font-weight:600;text-decoration:none;transition:background 0.2s;"
+        onmouseover="this.style.background='var(--blue-mid)'" onmouseout="this.style.background='var(--navy)'">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Get Directions on Google Maps
+      </a>
+    </div>
+  </div>
+</div>
+
+
+<!-- ===== NOTICES PAGE ===== -->
+<div class="page" id="page-notices">
+  <div class="page-hero">
+    <h1>Notices</h1>
+    <p>Important announcements and notices from Buriganga Equity Management Ltd.</p>
+  </div>
+  <div class="notices-section">
+    <h2>Latest Notices</h2>
+    <div id="notices-list"></div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="fb-name">Buriganga Equity Management Ltd.</div>
+      <div class="fb-sub">TREC# 211, DHAKA STOCK EXCHANGE PLC</div>
+      <p>Buriganga Equity Management Ltd. is a leading financial services provider offering cutting-edge trading solutions and investment services to clients nationwide.</p>
+      <div class="social-links">
+        <a href="https://www.facebook.com/" target="_blank" class="social-btn" title="Facebook">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.791-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.93-1.956 1.886v2.268h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/" target="_blank" class="social-btn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a onclick="showPage('notices')">Notices</a>
+      <a href="https://dsebd.org/index.php" target="_blank">DSE</a>
+      <a href="https://www.cse.com.bd/" target="_blank">CSE</a>
+      <a href="https://sec.gov.bd/" target="_blank">BSEC</a>
+      <a href="https://www.cdbl.com.bd/" target="_blank">CDBL</a>
+      <a href="https://dba-bd.org/" target="_blank">DBA</a>
+      <a href="https://www.bb.org.bd/en/index.php" target="_blank">Bangladesh Bank</a>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a onclick="showPage('services')">Online Trading</a>
+      <a onclick="showPage('services')">Wealth Management</a>
+      <a onclick="showPage('services')">Investment Research</a>
+      <a onclick="showPage('services')">Financial Roadmapping</a>
+      <a onclick="showPage('services')">Portfolio Management</a>
+    </div>
+    <div class="footer-col footer-contact">
+      <h4>Contact Us</h4>
+      <p>Stock Exchange Building, Roon# 211 <br> 9/F Motijheel C/A, Dhaka-1000.</p>
+      <p>02-57165307, 02-57165307</p>
+      <p>info@bemlbd.com, bemldse211@gmail.com</p>
+      <p>Sunday to Thursday: 9:00 AM to 5:30 PM</p>
+      <div style="margin-top:14px;">
+        <a href="https://play.google.com/store/search?q=dse+mobile&c=apps&pli=1" target="_blank" class="app-btn">
+          <span class="ab-small">Get it on</span><strong>Google Play</strong>
+        </a>
+        <a href="https://apps.apple.com/us/app/dse-mobile/id1118838624" target="_blank" class="app-btn">
+          <span class="ab-small">Download on</span><strong>App Store</strong>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Buriganga Equity Management Ltd.. All rights reserved. | Regulation &amp; Legal Disclaimer</div>
+</footer>
+
+<script>
+function showPage(name) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  var el = document.getElementById('page-' + name);
+  if (el) { el.classList.add('active'); window.scrollTo(0,0); }
+}
+
+function toggleMobileNav() {
+  var nav = document.getElementById('mobileNav');
+  var overlay = document.getElementById('mobileOverlay');
+  var btn = document.getElementById('hamburger');
+  var isOpen = nav.classList.contains('open');
+  if (isOpen) {
+    nav.classList.remove('open');
+    overlay.classList.remove('open');
+    btn.classList.remove('open');
+  } else {
+    nav.classList.add('open');
+    overlay.classList.add('open');
+    btn.classList.add('open');
+  }
+}
+
+function closeMobileNav() {
+  document.getElementById('mobileNav').classList.remove('open');
+  document.getElementById('mobileOverlay').classList.remove('open');
+  document.getElementById('hamburger').classList.remove('open');
+}
+
+// Download table data
+var downloads = [
+  ['01.','BO Account Opening Form','Account Opening Form.pdf'],
+  ['02.','Fund Withdrawal Requisition (BEFTN) Form','Withdrawal Requisition.pdf'],
+  ['03.','DSE Mobile Registration Form','DSE_Mobile_Registration.pdf'],
+  ['04.','BO Account Modification Form','Account Information Modification Form.pdf'],
+  ['05.','BO Account Closing Form','Account Cloasing Form.pdf'],
+  ['06.','DSE Investor User Manual','DSE-Investor User Guide.pdf'],
+  ['07.','DSE Mobile App User Manual','DSE-Mobile User Manual.pdf'],
+  ['08.','Buy-Sale Order Form','BUY SALE ORDER.pdf'],
+  ['09.','Transmission Form','Transmission Request Form.pdf'],
+  ['10.','Transfer Form','Transfer_Request_Form.pdf'],
+  ['11.','Demat Request Form','Demat Request Form.pdf'],
+  ['12.','Remat Request Form','Remate Request Form.pdf'],
+  ['13.','Pledge Form','PledgeForm.pdf'],
+  ['14.','Un-Pledge Form','UnplegeForm.pdf'],
+  ['15.','IPO Application Form-RB','IPO Application Form-RB.pdf'],
+  ['16.','IPO Application Form-NRB','IPO Application Form-NRB.pdf'],
+  ['17.','Bank Account Details','bankdetails.pdf']
+];
+var tbody = document.getElementById('download-tbody');
+downloads.forEach(function(d) {
+  var url = 'https://bemlbd.com/download/' + d[2];
+  tbody.innerHTML += '<tr><td class="sl">'+d[0]+'</td><td>'+d[1]+'</td><td><a href="'+url+'" target="_blank" class="dl-action-btn preview">Preview</a><a href="'+url+'" target="_blank" download class="dl-action-btn download">Download</a></td></tr>';
+});
+
+// Board of Directors
+var directors = [
+  {name:'Pradip Kumar Das',role:'Chairman',img:'pradip_kumar_das.png',desc:'Chairman of Buriganga Equity Management Ltd.. Director of Provati Insurance Company Ltd.'},
+  {name:'Md. Rafiqul Islam',role:'Managing Director',img:'rafiqul.jpg',desc:'Managing Director of Buriganga Equity Management Ltd..'},
+  {name:'Shahjahan Kabir',role:'Director',img:'shajahan_kabir.jpg',desc:'Director of Buriganga Equity Management Ltd.. Director of Provati Insurance Company Limited.'},
+  {name:'Md. Habibur Rahman',role:'Director',img:'habibur_rahman.png',desc:'Director of Buriganga Equity Management Ltd.. Director of Provati Insurance Company Limited.'},
+  {name:'Mohammed Saiduzzaman',role:'Director',img:'mdsaiduzzaman.jpeg',desc:'Director of Buriganga Equity Management Ltd.. Director of Provati Insurance Company Limited.'},
+  {name:'Mohammed Ashiqur Rahman',role:'Director',img:'image.jpg',desc:'Director of Buriganga Equity Management Ltd..'},
+  {name:'Farhana Parvin Alo',role:'Director',img:'farhanaalo.jpeg',desc:'Director of Buriganga Equity Management Ltd..'},
+  {name:'Mohammed Mofizur Rahman',role:'Nominated Director',img:'mofizur_rahman.jpg',desc:'Nominated Director of Provati Insurance PLC.'},
+  {name:'Md. Momin Ali',role:'Nominated Director',img:'momin_ali.png',desc:'Nominated Director of the Provati Insurance PLC.'},
+  {name:'Maroof Sattar Ali',role:'Nominated Director',img:'maroof_sattar.png',desc:'Nominated Director of the Provati Insurance PLC.'},
+  {name:'Md. Abdur Rahman Ansary',role:'Nominated Director',img:'abdur_rahman_ansary.png',desc:'Nominated Director of the Provati Insurance PLC.'}
+];
+var bg = document.getElementById('board-grid');
+directors.forEach(function(d) {
+  var initials = d.name.split(' ').slice(-2).map(function(w){return w[0];}).join('');
+  bg.innerHTML += '<div class="director-card"><div class="dir-img"><img src="https://bemlbd.com/images/directors/'+d.img+'" alt="'+d.name+'" onerror="this.style.display=\'none\';this.parentElement.querySelector(\'.dir-initials\').style.display=\'flex\'"><div class="dir-initials" style="display:none;">'+initials+'</div></div><div class="dir-body"><h4>'+d.name+'</h4><div class="dir-role">'+d.role+'</div><p>'+d.desc+'</p></div></div>';
+});
+
+// Departments
+var depts = [
+  {name:'Mr. Prodip Kumar Das',title:'Chairman',dept:'Administration Department',img:'pradipsir.png',path:'directors'},
+  {name:'Mr. Md. Rafiqul Islam',title:'Managing Director',dept:'Administration Department',img:'rafiqul.jpg',path:'directors'},
+  {name:'Mr. Md. Abdul Mannan',title:'Deputy General Manager & Company Secretary',dept:'Corporate Secretariat',img:'mannan.jpg',path:'image_staff'},
+  {name:'Mr. Md. Jakir Hossain',title:'Manager',dept:'Admin & Internal Audit Department',img:'jakir.jpg',path:'image_staff'},
+  {name:'Mr. Md. Imran Khan',title:'Manager',dept:'Accounts & Finance Department',img:'imran.jpg',path:'image_staff'},
+  {name:'Mr. Tasfique Mohammed Farhan Shahid',title:'Head of IT & CDBL',dept:'IT & CDBL Department',img:'tasfique.jpg',path:'image_staff'},
+  {name:'Mr. Md. Jashim Uddin',title:'Executive Officer',dept:'IT & CDBL Department',img:'jashim.jpg',path:'image_staff'},
+  {name:'Mr. AKM Jahirul Islam Chowdhury',title:'Senior Executive',dept:'Trade Operation Department',img:'jahir.jpg',path:'image_staff'},
+  {name:'Mr. Md. Rafiqul Alam Rinzu',title:'Branch Manager',dept:'Faridpur Branch',img:'faridpur.png',path:'image_staff'},
+  {name:'Mr. Tuton Kumar Saha',title:'Branch Manager',dept:'Narayangonj Branch',img:'tutonnew.jpg',path:'image_staff'},
+  {name:'Mr. Md. Saokat Akbar',title:'Branch Manager',dept:'Mirpur Branch',img:'mirpur.png',path:'image_staff'},
+  {name:'Mr. Shoukot Osman Sarker',title:'Branch Manager',dept:'Nilkhet Branch',img:'nilkhet.png',path:'image_staff'},
+  {name:'Mr. Md. Tarek Nowshad Rana',title:'Branch Manager',dept:'Patuakhali Branch',img:'image.jpg',path:'image_staff'}
+];
+var dg = document.getElementById('dept-grid');
+depts.forEach(function(d) {
+  dg.innerHTML += '<div class="dept-card"><div class="dept-img"><img src="https://bemlbd.com/images/'+d.path+'/'+d.img+'" alt="'+d.name+'" onerror="this.parentElement.innerHTML=\'<div style=&quot;width:70px;height:70px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;&quot;>'+d.name[4]+'</div>\'"></div><div class="dept-body"><h5>'+d.name+'</h5><div class="dept-title">'+d.title+'</div><div class="dept-dept">'+d.dept+'</div></div></div>';
+});
+
+// Employees
+var employees = [
+  {name:'Md. Abdul Mannan',title:'Deputy General Manager & Company Secretary',img:'mannan.jpg'},
+  {name:'Md. Jakir Hossain',title:'Manager (Admin & Internal Audit)',img:'jakir.jpg'},
+  {name:'Md. Imran Khan',title:'Manager, Accounts & Finance',img:'imran.jpg'},
+  {name:'Tasfique Mohammed Farhan Shahid',title:'Head of IT & CDBL',img:'tasfique.jpg'},
+  {name:'AKM Jahirul Islam Chowdhury',title:'Senior Executive Officer',img:'jahir.jpg'},
+  {name:'Md. Jashim Uddin',title:'Executive Officer, IT & CDBL',img:'jashim.jpg'},
+  {name:'Md. Mohiduzzaman Siddique',title:'Executive Officer, CDBL',img:'siddique.jpg'},
+  {name:'Md. Ibrahim Hossain Taher',title:'Senior Executive Officer',img:'taher.jpg'},
+  {name:'Md. Shakhawat Hossain',title:'Executive Officer',img:'shakhawat.png'},
+  {name:'Md. Rejaul Karim Bhuya',title:'Officer',img:'rezaul.jpg'},
+  {name:'Miss Rume Akter',title:'Junior Officer',img:'rume.png'},
+  {name:'Asha Rahman',title:'Officer',img:'asha.jpg'},
+  {name:'Md. Mahim Ahmed',title:'Junior Officer',img:'mahim.jpg'},
+  {name:'Suzan Mia',title:'Officer',img:'shuzan.jpg'},
+  {name:'Hafiz Mahmud',title:'Officer',img:'hafiz.jpg'},
+  {name:'Biswajit Das',title:'Officer',img:'biswajit.png'},
+  {name:'Md. Bashir Uddin',title:'Junior Officer',img:'bashir.jpg'},
+  {name:'Md. Ahsan Habib',title:'Junior Officer',img:'habib.png'},
+  {name:'Md. Hasibul Hassan',title:'Junior Officer',img:'hasibul.jpg'},
+  {name:'Mithun Chandra Karmakar',title:'Officer',img:'mithunnew.jpg'},
+  {name:'Tuton Kumar Saha',title:'Officer',img:'tutonnew.jpg'},
+  {name:'Md. Apu Shikder',title:'Junior Officer',img:'apunew.jpg'},
+  {name:'Abanty Zaman Rachita',title:'Junior Officer',img:'image.jpg'}
+];
+var eg = document.getElementById('emp-grid');
+employees.forEach(function(e) {
+  var initial = e.name.trim()[0];
+  eg.innerHTML += '<div class="dept-card"><div class="dept-img"><img src="https://bemlbd.com/images/image_staff/'+e.img+'" alt="'+e.name+'" onerror="this.style.display=\'none\';this.parentElement.querySelector(\'.emp-initials\').style.display=\'flex\'"><div class="emp-initials" style="display:none;width:70px;height:70px;border-radius:50%;background:var(--blue);color:#fff;align-items:center;justify-content:center;font-weight:700;font-size:22px;">'+initial+'</div></div><div class="dept-body"><h5>'+e.name+'</h5><div class="dept-title">'+e.title+'</div></div></div>';
+});
+
+// Sample Notices
+var notices = [
+  {title:'DSE Trading Holiday Notice - Eid ul-Adha 2025', date:'May 2025', badge:'Holiday'},
+  {title:'New BO Account Opening Procedure Update', date:'April 2025', badge:'Update'},
+  {title:'BEFTN Fund Transfer Timing Change', date:'March 2025', badge:'Notice'},
+  {title:'Digital Platform Upgrade Maintenance Window', date:'February 2025', badge:'Maintenance'},
+  {title:'IPO Application - New Guidelines 2025', date:'January 2025', badge:'IPO'},
+  {title:'Annual General Meeting 2024 - Notice to Shareholders', date:'December 2024', badge:'AGM'}
+];
+var nl = document.getElementById('notices-list');
+notices.forEach(function(n) {
+  nl.innerHTML += '<div class="notice-card"><div><div class="notice-title">'+n.title+'</div><div class="notice-date" style="margin-top:4px;">'+n.date+'</div></div><span class="notice-badge">'+n.badge+'</span></div>';
+});
+</script>
+
+<!-- Job Popup -->
+<div id="jobPopupOverlay">
+  <div id="jobPopup">
+    <div class="popup-header">
+      <h2>বিশেষ বিজ্ঞপ্তি </h2>
+      <button class="popup-close" onclick="closeJobPopup()">✕</button>
+    </div>
+    <div class="popup-body">
+      <div class="popup-position"> BO Account Renewal 2026–27 </div>
+      <p class="popup-desc", >
+        সম্মানিত বিনিয়োগকারীদের অবগতির জন্য জানানো যাচ্ছে যে, ২০২৬–২৭ অর্থ বছরের (জুলাই–জুন) জন্য B.O. একাউন্ট বার্ষিক নবায়ন ফি পরিশোধ প্রক্রিয়া শুরু হয়েছে।
+ নির্ধারিত সময়ের মধ্যে নবায়ন ফি পরিশোধ করুন। শেষ তারিখ: ৩০ জুন ২০২৬। নবায়ন ফি: ৳১৫০ (একশত পঞ্চাশ টাকা মাত্র)। সময়মতো নবায়ন করুন এবং আপনার বিনিয়োগ সেবা নির্বিঘ্ন রাখুন।
+      </p>
+      <div class="popup-email-label"> যোগাযোগ করুন:-</div>
+      <div class="popup-email-addr">01516789371</div>
+    </div>
+  </div>
+</div>
+
+<!-- Scroll To Top Button -->
+<button id="scrollTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="উপরে যান">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M4 15l8-8 8 8" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </svg>
+</button>
+<script>
+  var scrollBtn = document.getElementById('scrollTopBtn');
+  window.addEventListener('scroll', function() {
+    if (window.scrollY > 300) {
+      scrollBtn.classList.add('visible');
+    } else {
+      scrollBtn.classList.remove('visible');
+    }
+  });
+
+  // Auto show popup after 2 seconds
+  setTimeout(function() {
+    document.getElementById('jobPopupOverlay').style.display = 'flex';
+    setTimeout(function() {
+      document.getElementById('jobPopupOverlay').style.opacity = '1';
+      document.getElementById('jobPopup').style.transform = 'scale(1)';
+    }, 10);
+  }, 2000);
+
+  function closeJobPopup() {
+    var overlay = document.getElementById('jobPopupOverlay');
+    overlay.style.opacity = '0';
+    document.getElementById('jobPopup').style.transform = 'scale(0.9)';
+    setTimeout(function() { overlay.style.display = 'none'; }, 300);
+  }
+
+  // Close on overlay click
+  document.getElementById('jobPopupOverlay').addEventListener('click', function(e) {
+    if (e.target === this) closeJobPopup();
+  });
+</script>
+
+<!-- ===== COOKIE CONSENT BANNER ===== -->
+<div id="cookieBanner" style="
+  display:none;
+  position:fixed;
+  bottom:0; left:0; right:0;
+  background:#0d1b5e;
+  color:#fff;
+  padding:16px 28px;
+  z-index:9999;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:14px;
+  box-shadow:0 -4px 20px rgba(0,0,0,0.2);
+  font-family:'DM Sans',sans-serif;
+  font-size:14px;
+  animation: slideUpCookie 0.4s ease;
+">
+<style>
+@keyframes slideUpCookie {
+  from { transform: translateY(100%); opacity:0; }
+  to   { transform: translateY(0);    opacity:1; }
+}
+</style>
+  <div style="flex:1; min-width:220px;">
+    🍪 আমাদের ওয়েবসাইট আপনার ব্রাউজিং অভিজ্ঞতা উন্নত করতে <strong>Cookies</strong> ব্যবহার করে।
+    <a href="#" onclick="showPage('privacy');cookieBannerHide();return false;" style="color:#F9A825;text-decoration:underline;margin-left:6px;">আরও জানুন</a>
+  </div>
+  <div style="display:flex;gap:10px;flex-shrink:0;">
+    <button onclick="cookieDecline()" style="
+      background:transparent;border:1px solid rgba(255,255,255,0.4);
+      color:#fff;padding:8px 18px;border-radius:6px;cursor:pointer;font-size:13px;">
+      প্রত্যাখ্যান করুন
+    </button>
+    <button onclick="cookieAccept()" style="
+      background:#F9A825;border:none;
+      color:#0d1b5e;padding:8px 22px;border-radius:6px;cursor:pointer;
+      font-weight:700;font-size:13px;">
+      সম্মতি দিন ✓
+    </button>
+  </div>
+</div>
+
+<script>
+// ===== COOKIE HELPER =====
+function setCookie(name, value, days) {
+  var d = new Date();
+  d.setTime(d.getTime() + days * 24 * 60 * 60 * 1000);
+  document.cookie = name + '=' + value + ';expires=' + d.toUTCString() + ';path=/;SameSite=Lax';
+}
+function getCookie(name) {
+  var nameEQ = name + '=';
+  var ca = document.cookie.split(';');
+  for (var i = 0; i < ca.length; i++) {
+    var c = ca[i].trim();
+    if (c.indexOf(nameEQ) === 0) return c.substring(nameEQ.length);
+  }
+  return null;
+}
+
+// ===== COOKIE BANNER LOGIC =====
+function cookieAccept() {
+  setCookie('beml_cookie_consent', 'accepted', 365);
+  cookieBannerHide();
+  // Enable analytics / tracking here if needed
+}
+function cookieDecline() {
+  setCookie('beml_cookie_consent', 'declined', 30);
+  cookieBannerHide();
+}
+function cookieBannerHide() {
+  var b = document.getElementById('cookieBanner');
+  b.style.animation = 'none';
+  b.style.transition = 'transform 0.3s ease, opacity 0.3s ease';
+  b.style.transform = 'translateY(100%)';
+  b.style.opacity = '0';
+  setTimeout(function() { b.style.display = 'none'; }, 320);
+}
+
+// Show banner only if consent not yet given
+window.addEventListener('DOMContentLoaded', function() {
+  var consent = getCookie('beml_cookie_consent');
+  if (!consent) {
+    setTimeout(function() {
+      var b = document.getElementById('cookieBanner');
+      b.style.display = 'flex';
+    }, 1500);
+  }
+});
+</script>
+
+</body>
+</html>
